@@ -1,0 +1,5 @@
+{
+  "name": "OpsFlow: Role-Based Operational Platform",
+  "description": "A high-performance operational hub for managing hierarchical tasks, resource bookings, and secure audit logs with integrated Gemini AI insights for process optimization.",
+  "requestFramePermissions": []
+}
